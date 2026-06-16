@@ -1,0 +1,47 @@
+# Node / frontend / desktop
+node_modules/
+frontend/node_modules/
+desktop/node_modules/
+dist/
+build/
+out/
+frontend/dist/
+desktop/dist/
+desktop/out/
+*.tsbuildinfo
+frontend/vite.config.js
+frontend/vite.config.d.ts
+
+# Java
+target/
+backend/target/
+.mvn/wrapper/maven-wrapper.jar
+
+# Python
+venv/
+.venv/
+audio-ai-engine/.venv/
+__pycache__/
+audio-ai-engine/__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local runtime data
+backend/data/*.db
+backend/data/*.lock.db
+*.sqlite
+*.sqlite3
+
+# Editors and local configuration
+.idea/
+.vscode/
+.env
+.env.*
+!.env.example
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
